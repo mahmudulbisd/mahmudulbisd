@@ -1,30 +1,39 @@
-# Hi there, I'm Mahmudul Hasan (Polash) 👋
+## Hi there, I'm Mahmudul Hasan 👋
 
-I am a **GoHighLevel (GHL) Expert, AI Automation Specialist, and Web Developer** who helps agencies and service-based businesses put their growth on autopilot. Currently, I am also working as a **Project Manager at Rain Assembly**, overseeing complex tech workflows and agency operations.
+I'm a **Marketing Operations & Growth Specialist** connecting paid traffic, high-converting web funnels, and CRM automation into predictable revenue. Over the past **7+ years**, I've supported **200+ global clients** across the US, UK, and Australia — including ongoing remote operations at **Rain Assembly** across 30+ client accounts.
 
-Based in **Bogura, Bangladesh** 🌍
-
-### 🚀 What I Do
-* 🤖 **AI & Automation:** Building smart workflows using **n8n**, Claude/Gemini APIs, and Conversational AI agents to automate lead responses.
-* ⚙️ **CRM Architecture:** Advanced **GoHighLevel (GHL)** setups, custom dashboards, sales pipelines, and agency snapshots.
-* 💻 **Web Development:** Developing high-converting, scalable websites using **WordPress & Shopify**.
-* 📈 **Growth & Lead Gen:** Executing targeted Meta Ads and automated LinkedIn outreach strategies.
-
-### 🛠️ Tech Stack & Skills
-* **Automation & AI:** n8n, Claude API, Gemini API, AI Voice/Chatbots
-* **CRM & Marketing:** GoHighLevel (GHL), Meta Ads Manager, Google Analytics
-* **Web & CMS:** WordPress, Shopify (Liquid), Wix, HTML5, CSS3, JavaScript
-* **Server & Management:** Plesk, cPanel, Trello/Asana (Project Management)
-
-### ⚡ Beyond the Code
-* 🚀 Founder of **Net Wise Host** (Web Hosting Company)
-* 💡 Deeply passionate about streamlining business operations through AI-driven systems.
-* 📈 Constant learner, currently exploring advanced conversational AI logic and SaaS architectures.
-
-### 📫 Let's Connect
-* **LinkedIn:** [linkedin.com/in/mahmudulbisd](https://linkedin.com/in/mahmudulbisd)
-* **Website:** [mahmudulhasan.site](https://mahmudulhasan.site/)
-* **Email:** mahmudul.bisd@gmail.com
+Based in Bangladesh · Comfortable with full **US & UK timezone overlap**.
 
 ---
-⭐️ *“Automating the ordinary to focus on the extraordinary.”*
+
+### What I Do
+
+- **CRM & Marketing Automation:** End-to-end **GoHighLevel (GHL)** architecture, snapshots, lead pipelines, SMS/email workflows, missed-call text-back, and integrations using **Zapier, Make, and n8n**.
+- **Paid Media & Conversion Tracking:** Full-funnel **Meta Ads, Google Ads, and LinkedIn Ads** backed by **GA4, Google Tag Manager (GTM), Meta Pixel, and Server-Side CAPI**.
+- **E-Commerce & Web Funnels:** Conversion-focused **Shopify** stores, **WooCommerce**, **WordPress (Elementor Pro)** landing pages, and **Next.js** web builds.
+- **Infrastructure & Tech Ops:** Domain/DNS configuration, **cPanel / Plesk** server administration, and zero-downtime **GoDaddy-to-Microsoft 365** tenant migrations & admin support.
+
+---
+
+### Tech Stack & Platforms
+
+- **CRM & Automation:** GoHighLevel (GHL) · Zapier · Make · n8n · AI Chatbots (Claude / OpenAI API)
+- **Paid Media & Analytics:** Meta Ads Manager · Google Ads · LinkedIn Ads · GA4 · GTM · Server-Side CAPI
+- **Web & E-Commerce:** Shopify (Liquid) · WordPress · Elementor Pro · WooCommerce · Next.js · Tailwind CSS
+- **Cloud & Server Ops:** Microsoft 365 Admin · Plesk · cPanel · DNS / SSL · GitHub
+
+---
+
+### Availability & Track Record
+
+- **100% Job Success Score** on Upwork (with 5.0★ repeat Shopify & web optimization clients)
+- **30+ GoHighLevel systems** deployed and maintained across US agency sub-accounts
+- Open to **full-time remote Marketing Operations / GHL roles**, monthly retainers, and focused technical sprints
+
+---
+
+### Let's Connect
+
+- **Portfolio:** [mahmudulhasan.site](https://www.mahmudulhasan.site)
+- **LinkedIn:** [linkedin.com/in/mahmudulbisd](https://linkedin.com/in/mahmudulbisd)
+- **Email:** [mahmudul.bisd@gmail.com](mailto:mahmudul.bisd@gmail.com)
